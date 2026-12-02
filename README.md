@@ -40,6 +40,7 @@ Access real-time web information and specialized search capabilities.
 - [@modelcontextprotocol/server-brave-search](https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search) 📱 ☁️ - Web search via Brave's Search API
 - [ac3xx/mcp-servers-kagi](https://github.com/ac3xx/mcp-servers-kagi) 📱 ☁️ - Integration with Kagi search engine
 - [blazickjp/arxiv-mcp-server](https://github.com/blazickjp/arxiv-mcp-server) 🐍 ☁️ - Research paper search through ArXiv
+- [scaff-search/scaff-search](https://github.com/scaff-search/scaff-search) ☁️ - Free remote meta-search MCP, no API key — connect via `https://search.scaff.dev/mcp`
 
 ### Databases 🗄️
 Query and analyze data while maintaining security.
